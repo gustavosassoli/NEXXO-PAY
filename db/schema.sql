@@ -1,0 +1,12 @@
+-- ⚠️  ATENÇÃO: Este arquivo é mantido apenas para referência histórica.
+-- O schema oficial é gerido via migrações versionadas em db/migrations/.
+--
+-- Para criar/atualizar o banco de dados, use:
+--   npm run db:migrate
+-- (requer DATABASE_URL no ambiente)
+--
+-- Migrações disponíveis:
+--   0001_init.sql      - Schema inicial (users, wallets, auth_nonces, payments, etc.)
+--   0002_hardening.sql - Auditoria, rate limiting, machine de estados, constraints
+--
+-- Não execute este arquivo diretamente em produção.
